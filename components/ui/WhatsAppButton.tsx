@@ -1,11 +1,10 @@
-"use client"
-
 import { MessageCircle } from "lucide-react"
+import { whatsappUrl } from "@/lib/data/contact"
 
 export function WhatsAppButton() {
   return (
     <a
-      href="https://wa.me/34628611458"
+      href={whatsappUrl("Hola, me gustaría pedir cita en Laurisilva.")}
       target="_blank"
       rel="noopener noreferrer"
       aria-label="Contactar por WhatsApp"

@@ -50,7 +50,9 @@ components/
 └── ui/               # Reusable UI components (Button, Card) - Shadcn-style
 
 lib/
-├── data/             # Static data exports (services, team, contact info)
+├── data/             # Static data exports (services, team, contact + opening hours, faq, legal)
+├── seo/jsonld.ts     # Schema.org JSON-LD builders (VeterinaryCare, WebSite, FAQPage)
+├── site.ts           # siteConfig: public URL (NEXT_PUBLIC_SITE_URL), title, description
 └── utils.ts          # cn() utility for className merging
 
 types/
@@ -88,10 +90,11 @@ public/images/        # Static images (logo.jpeg, sala.jpeg, etc.)
    - Optional fields marked with `?`
    - Use `Readonly<{ children: React.ReactNode }>` for layout props
 
-6. **SEO**: Comprehensive metadata in `app/layout.tsx`
-   - Next.js Metadata API for meta tags
-   - Schema.org JSON-LD structured data for VeterinaryCare
-   - OpenGraph tags configured
+6. **SEO**: Metadata in `app/layout.tsx`, built from `lib/site.ts`
+   - Never hardcode the domain: use `siteConfig.url` / `absoluteUrl()` (set `NEXT_PUBLIC_SITE_URL` in production, see `.env.example`)
+   - JSON-LD is generated from `lib/data/*` in `lib/seo/jsonld.ts`; the FAQ schema must match the visible `FaqSection`
+   - OG image: `app/opengraph-image.jpg`; icons: `app/icon.png`, `app/apple-icon.png`
+   - Legal pages (`/aviso-legal`, `/politica-privacidad`, `/politica-cookies`) read `lib/data/legal.ts` and are `noindex`
 
 ## Common Tasks
 
@@ -106,11 +109,11 @@ public/images/        # Static images (logo.jpeg, sala.jpeg, etc.)
 3. Reference with `/images/filename.jpg` in the `image` field
 
 ### Modifying Contact Details
-Update `lib/data/contact.ts` - changes automatically propagate to:
-- Contact section
-- Footer
-- Schema.org JSON-LD in layout
-- Email/WhatsApp links
+Update `lib/data/contact.ts` (phones, address, geo, opening hours) - changes automatically propagate to:
+- Contact section, Footer, Hero and floating WhatsApp button
+- FAQ answers (`lib/data/faq.ts`)
+- Schema.org JSON-LD
+- Legal pages
 
 ### Adding Gallery Images
 1. Place images in `public/images/`
@@ -130,4 +133,5 @@ Edit CSS variables in `app/globals.css` (`:root` section):
 - **Responsive Design**: Mobile-first approach, test all breakpoints (sm, md, lg)
 - **Package Manager**: This project uses **pnpm**, not npm or yarn
 - **Spanish Language**: All content is in Spanish (es_ES locale)
-- **Deployment Target**: Optimized for Vercel (referenced in README)
+- **Deployment Target**: Vercel (commercial site → Pro plan required). Set `NEXT_PUBLIC_SITE_URL` to the custom domain
+- **Node**: Next 16 needs Node ≥ 20 (system Node is 16; use the fnm-installed v24)

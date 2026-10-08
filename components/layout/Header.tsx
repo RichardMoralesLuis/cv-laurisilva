@@ -8,22 +8,19 @@ import { Button } from "@/components/ui/button"
 import { cn } from "@/lib/utils"
 
 const navLinks = [
-  { href: "#inicio", label: "Inicio" },
-  { href: "#servicios", label: "Servicios" },
-  { href: "#instalaciones", label: "Instalaciones" },
-  { href: "#equipo", label: "Equipo" },
-  { href: "#tienda", label: "Tienda" },
-  { href: "#contacto", label: "Contacto" },
+  { href: "/#inicio", label: "Inicio" },
+  { href: "/#servicios", label: "Servicios" },
+  { href: "/#instalaciones", label: "Instalaciones" },
+  { href: "/#equipo", label: "Equipo" },
+  { href: "/#tienda", label: "Tienda" },
+  { href: "/#contacto", label: "Contacto" },
 ]
 
 export function Header() {
   const [isScrolled, setIsScrolled] = useState(false)
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false)
-  const [isMounted, setIsMounted] = useState(false)
 
   useEffect(() => {
-    setIsMounted(true)
-
     const handleScroll = () => {
       setIsScrolled(window.scrollY > 20)
     }
@@ -44,11 +41,11 @@ export function Header() {
       <div className="container mx-auto px-4">
         <div className="flex items-center justify-between">
           {/* Logo */}
-          <Link href="#inicio" className="flex items-center gap-3">
+          <Link href="/#inicio" className="flex items-center gap-3">
             <div className="relative w-16 h-16 md:w-20 md:h-20 rounded-full overflow-hidden">
               <Image
                 src="/images/logo.jpeg"
-                alt="Laurisilva Logo"
+                alt="Logo de Laurisilva Clínica Veterinaria"
                 fill
                 sizes="(max-width: 768px) 64px, 80px"
                 className="object-cover scale-125"
@@ -80,7 +77,7 @@ export function Header() {
               </Link>
             ))}
             <Button variant="default" size="sm" asChild>
-              <Link href="#contacto">Contactar</Link>
+              <Link href="/#contacto">Contactar</Link>
             </Button>
           </nav>
 
@@ -89,7 +86,8 @@ export function Header() {
             suppressHydrationWarning
             onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
             className="lg:hidden p-2"
-            aria-label="Toggle menu"
+            aria-label={isMobileMenuOpen ? "Cerrar menú" : "Abrir menú"}
+            aria-expanded={isMobileMenuOpen}
           >
             {isMobileMenuOpen ? (
               <X className={cn("w-6 h-6", isScrolled ? "text-dark" : "text-white")} />
@@ -113,7 +111,7 @@ export function Header() {
               </Link>
             ))}
             <Button variant="default" className="mt-2" asChild>
-              <Link href="#contacto" onClick={() => setIsMobileMenuOpen(false)}>
+              <Link href="/#contacto" onClick={() => setIsMobileMenuOpen(false)}>
                 Contactar
               </Link>
             </Button>

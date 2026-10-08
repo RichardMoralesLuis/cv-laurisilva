@@ -1,12 +1,10 @@
 import { Button } from "@/components/ui/button"
 import { Card, CardContent } from "@/components/ui/card"
-import { contactInfo } from "@/lib/data/contact"
+import { contactInfo, formatSlots, toE164, whatsappUrl } from "@/lib/data/contact"
+import { MapEmbed } from "@/components/sections/MapEmbed"
 import { MapPin, Mail, MessageCircle, Instagram, Clock } from "lucide-react"
 
 export function ContactSection() {
-  // Google Maps embed for Calle Sevilla 24, Finca España, La Laguna
-  const mapSrc = `https://maps.google.com/maps?q=28.47724259536949,-16.30097361306137&t=&z=17&ie=UTF8&iwloc=&output=embed`
-
   return (
     <section id="contacto" className="py-20 bg-cream">
       <div className="container mx-auto px-4">
@@ -36,7 +34,7 @@ export function ContactSection() {
                   <p className="text-gray-600">{contactInfo.address.full}</p>
                   <Button variant="link" size="sm" className="px-0 mt-1" asChild>
                     <a
-                      href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(contactInfo.address.full)}`}
+                      href={contactInfo.mapsUrl}
                       target="_blank"
                       rel="noopener noreferrer"
                     >
@@ -71,16 +69,18 @@ export function ContactSection() {
                   <h4 className="font-semibold mb-1">Teléfono / WhatsApp</h4>
                   <div className="flex flex-col gap-1">
                     <a
-                      href={`tel:${contactInfo.phone?.replace(/\s/g, "")}`}
+                      href={`tel:${toE164(contactInfo.phone)}`}
                       className="text-primary hover:underline"
                     >
                       {contactInfo.phone}
                     </a>
                     <a
-                      href={`https://wa.me/${contactInfo.whatsapp}`}
+                      href={whatsappUrl()}
+                      target="_blank"
+                      rel="noopener noreferrer"
                       className="text-primary hover:underline flex items-center gap-1"
                     >
-                      628 61 14 58 (WhatsApp)
+                      {contactInfo.whatsappDisplay} (WhatsApp)
                     </a>
                   </div>
                 </div>
@@ -94,9 +94,12 @@ export function ContactSection() {
                 <div>
                   <h4 className="font-semibold mb-1">Horario</h4>
                   <div className="text-gray-600 space-y-0.5">
-                    <p>Lunes a Jueves: 9:30 - 13:30 y 17:00 - 20:00</p>
-                    <p>Viernes: 10:00 - 16:00</p>
-                    <p className="text-sm text-gray-500">Sábados, domingos y festivos: cerrado</p>
+                    {contactInfo.openingHours.map((hours) => (
+                      <p key={hours.label}>
+                        {hours.label}: {formatSlots(hours)}
+                      </p>
+                    ))}
+                    <p className="text-sm text-gray-500">{contactInfo.closedNote}</p>
                   </div>
                 </div>
               </div>
@@ -114,7 +117,7 @@ export function ContactSection() {
                     rel="noopener noreferrer"
                     className="text-primary hover:underline"
                   >
-                    @cvlaurisilva
+                    {contactInfo.socialMedia.instagramHandle}
                   </a>
                 </div>
               </div>
@@ -122,7 +125,7 @@ export function ContactSection() {
               {/* CTA Buttons */}
               <div className="flex flex-col sm:flex-row gap-3 pt-4">
                 <Button variant="default" size="lg" className="flex-1" asChild>
-                  <a href={`https://wa.me/${contactInfo.whatsapp}`} target="_blank" rel="noopener noreferrer">
+                  <a href={whatsappUrl("Hola, me gustaría pedir cita en Laurisilva.")} target="_blank" rel="noopener noreferrer">
                     <MessageCircle className="w-5 h-5 mr-2" />
                     WhatsApp
                   </a>
@@ -140,16 +143,7 @@ export function ContactSection() {
           {/* Map */}
           <Card>
             <CardContent className="p-0 h-full min-h-[500px]">
-              <iframe
-                src={mapSrc}
-                width="100%"
-                height="100%"
-                style={{ border: 0, minHeight: "500px", borderRadius: "0.5rem" }}
-                allowFullScreen
-                loading="lazy"
-                referrerPolicy="no-referrer-when-downgrade"
-                title="Ubicación Clínica Veterinaria Laurisilva"
-              />
+              <MapEmbed />
             </CardContent>
           </Card>
         </div>
