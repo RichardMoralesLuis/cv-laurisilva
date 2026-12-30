@@ -5,6 +5,7 @@ import { ServicesSection } from "@/components/sections/ServicesSection"
 import { FacilitiesSection } from "@/components/sections/FacilitiesSection"
 import { TeamSection } from "@/components/sections/TeamSection"
 import { StoreSection } from "@/components/sections/StoreSection"
+import { FaqSection } from "@/components/sections/FaqSection"
 import { ContactSection } from "@/components/sections/ContactSection"
 import { WhatsAppButton } from "@/components/ui/WhatsAppButton"
 
@@ -19,6 +20,7 @@ export default function Home() {
         <FacilitiesSection />
         <TeamSection />
         <StoreSection />
+        <FaqSection />
         <ContactSection />
       </main>
       <Footer />

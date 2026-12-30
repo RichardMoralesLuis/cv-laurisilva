@@ -2,6 +2,7 @@ import Image from "next/image"
 import Link from "next/link"
 import { Button } from "@/components/ui/button"
 import { MessageCircle, ChevronDown } from "lucide-react"
+import { whatsappUrl } from "@/lib/data/contact"
 
 export function HeroSection() {
   return (
@@ -9,12 +10,12 @@ export function HeroSection() {
       {/* Background Image with Overlay */}
       <div className="absolute inset-0 z-0">
         <Image
-          src="/images/Portada.jpeg"
-          alt="Clínica Veterinaria Laurisilva"
+          src="/images/portada-camaleon.jpeg"
+          alt="Camaleón verde y naranja sobre una rama"
           fill
-          className="object-cover"
+          sizes="100vw"
+          className="object-cover object-[66%_20%]"
           priority
-          quality={90}
         />
         <div className="absolute inset-0 bg-gradient-to-b from-black/60 via-black/50 to-black/70" />
       </div>
@@ -25,7 +26,7 @@ export function HeroSection() {
         <div className="relative w-36 h-36 sm:w-48 sm:h-48 md:w-64 md:h-64 lg:w-72 lg:h-72 mx-auto mb-8 rounded-full overflow-hidden shadow-2xl">
           <Image
             src="/images/logo.jpeg"
-            alt="Laurisilva Logo"
+            alt="Logo de Laurisilva Clínica Veterinaria"
             fill
             className="object-cover scale-125 drop-shadow-2xl"
             priority
@@ -36,7 +37,7 @@ export function HeroSection() {
         <h1 className="font-heading font-bold text-4xl md:text-6xl lg:text-7xl mb-4 drop-shadow-lg">
           Laurisilva{" "}
           <span className="block text-3xl md:text-4xl lg:text-5xl font-semibold mt-1">
-            Clínica Veterinaria en La Laguna
+            Clínica Veterinaria en La Laguna, Tenerife
           </span>
         </h1>
 
@@ -48,10 +49,15 @@ export function HeroSection() {
         {/* CTAs */}
         <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
           <Button variant="default" size="lg" asChild>
-            <Link href="#contacto" className="flex items-center gap-2">
+            <a
+              href={whatsappUrl("Hola, me gustaría pedir cita en Laurisilva.")}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="flex items-center gap-2"
+            >
               <MessageCircle className="w-5 h-5" />
-              Contactar por WhatsApp
-            </Link>
+              Pedir cita por WhatsApp
+            </a>
           </Button>
           <Button variant="outline" size="lg" asChild className="bg-white/10 backdrop-blur-sm border-white text-white hover:bg-white hover:text-dark">
             <Link href="#servicios">Ver Servicios</Link>
