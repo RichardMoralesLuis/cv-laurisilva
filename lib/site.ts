@@ -17,7 +17,7 @@ export const siteConfig = {
   locale: "es_ES",
   title: "Veterinario de Exóticos en Tenerife (La Laguna) | Laurisilva",
   description:
-    "Clínica veterinaria en La Laguna, Tenerife, especialista en exóticos: reptiles, aves, anfibios y peces. También ganadería, perros y gatos. Pide cita.",
+    "Clínica veterinaria en La Laguna, Tenerife, especializada en exóticos: reptiles, aves, conejos y peces. También ganadería, perros y gatos. Pide cita.",
 }
 
 export function absoluteUrl(path = "/"): string {

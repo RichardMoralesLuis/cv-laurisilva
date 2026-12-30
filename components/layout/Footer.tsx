@@ -33,16 +33,25 @@ export function Footer() {
           <div className="flex flex-col items-center">
             <h2 className="font-heading font-semibold mb-4 text-base">Enlaces Rápidos</h2>
             <nav className="flex flex-col gap-2 text-sm">
-              <Link href="/#inicio" className="text-gray-300 hover:text-primary transition-colors">
+              <Link href="/#inicio" className="text-gray-300 hover:text-white transition-colors">
                 Inicio
               </Link>
-              <Link href="/#servicios" className="text-gray-300 hover:text-primary transition-colors">
+              <Link href="/especialidades" className="text-gray-300 hover:text-white transition-colors">
+                Especialidades
+              </Link>
+              <Link href="/equipo" className="text-gray-300 hover:text-white transition-colors">
+                Equipo
+              </Link>
+              <Link href="/consejos" className="text-gray-300 hover:text-white transition-colors">
+                Consejos
+              </Link>
+              <Link href="/#servicios" className="text-gray-300 hover:text-white transition-colors">
                 Servicios
               </Link>
-              <Link href="/#preguntas-frecuentes" className="text-gray-300 hover:text-primary transition-colors">
+              <Link href="/#preguntas-frecuentes" className="text-gray-300 hover:text-white transition-colors">
                 Preguntas Frecuentes
               </Link>
-              <Link href="/#contacto" className="text-gray-300 hover:text-primary transition-colors">
+              <Link href="/#contacto" className="text-gray-300 hover:text-white transition-colors">
                 Contacto
               </Link>
             </nav>
@@ -52,13 +61,13 @@ export function Footer() {
           <div className="flex flex-col items-center md:items-end">
             <h2 className="font-heading font-semibold mb-4 text-base">Contacto</h2>
             <div className="flex flex-col gap-2 text-sm text-gray-300 text-center md:text-right">
-              <a href={`mailto:${contactInfo.email}`} className="hover:text-primary transition-colors">
+              <a href={`mailto:${contactInfo.email}`} className="hover:text-white transition-colors">
                 {contactInfo.email}
               </a>
               <p>
-                <a href={`tel:${toE164(contactInfo.phone)}`} className="hover:text-primary transition-colors">{contactInfo.phone}</a>
+                <a href={`tel:${toE164(contactInfo.phone)}`} className="hover:text-white transition-colors">{contactInfo.phone}</a>
                 {" / "}
-                <a href={`tel:${toE164(contactInfo.whatsapp)}`} className="hover:text-primary transition-colors">{contactInfo.whatsappDisplay}</a>
+                <a href={`tel:${toE164(contactInfo.whatsapp)}`} className="hover:text-white transition-colors">{contactInfo.whatsappDisplay}</a>
               </p>
               <address className="not-italic">
                 <p>{contactInfo.address.street}</p>
@@ -74,7 +83,7 @@ export function Footer() {
                   href={contactInfo.socialMedia.instagram}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 hover:text-primary transition-colors"
+                  className="inline-flex items-center gap-2 hover:text-white transition-colors"
                 >
                   <Instagram className="w-5 h-5" />
                   {contactInfo.socialMedia.instagramHandle}
@@ -90,11 +99,11 @@ export function Footer() {
             © {currentYear} Laurisilva - Clínica Veterinaria. Todos los derechos reservados.
           </p>
           <nav aria-label="Información legal" className="text-xs text-gray-300 mt-2 flex flex-wrap justify-center gap-2">
-            <Link href="/aviso-legal" className="hover:text-primary transition-colors">Aviso Legal</Link>
+            <Link href="/aviso-legal" className="hover:text-white transition-colors">Aviso Legal</Link>
             <span aria-hidden>|</span>
-            <Link href="/politica-privacidad" className="hover:text-primary transition-colors">Política de Privacidad</Link>
+            <Link href="/politica-privacidad" className="hover:text-white transition-colors">Política de Privacidad</Link>
             <span aria-hidden>|</span>
-            <Link href="/politica-cookies" className="hover:text-primary transition-colors">Política de Cookies</Link>
+            <Link href="/politica-cookies" className="hover:text-white transition-colors">Política de Cookies</Link>
           </nav>
         </div>
       </div>

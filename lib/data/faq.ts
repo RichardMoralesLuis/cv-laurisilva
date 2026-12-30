@@ -9,7 +9,7 @@ export const faqs: FaqItem[] = [
   {
     question: "¿Qué animales exóticos atienden en Laurisilva?",
     answer:
-      "Atendemos todo tipo de animales exóticos: reptiles (iguanas, tortugas, camaleones, serpientes), aves (loros, rapaces, palomas, canarios), anfibios, peces ornamentales y de estanque, así como fauna silvestre y animales de zoológico.",
+      "Atendemos todo tipo de animales exóticos: reptiles (iguanas, tortugas, camaleones, serpientes), aves (loros, rapaces, palomas, canarios), anfibios, peces ornamentales y de estanque, pequeños mamíferos, invertebrados, así como fauna silvestre y animales de zoológico.",
   },
   {
     question: "¿Atienden también perros, gatos y ganado?",
@@ -22,7 +22,11 @@ export const faqs: FaqItem[] = [
   },
   {
     question: "¿Cómo puedo pedir cita?",
-    answer: `Puedes pedir cita llamando al ${contactInfo.phone}, escribiendo por WhatsApp al ${contactInfo.whatsappDisplay} o enviando un email a ${contactInfo.email}.`,
+    answer: `Trabajamos principalmente con cita previa. Puedes pedirla llamando al ${contactInfo.phone}, escribiendo por WhatsApp al ${contactInfo.whatsappDisplay} o enviando un email a ${contactInfo.email}.`,
+  },
+  {
+    question: "¿Atienden urgencias?",
+    answer: `Atendemos urgencias dentro de nuestro horario de apertura y según disponibilidad. Llámanos antes de venir al ${contactInfo.phone}. No disponemos de servicio de urgencias fuera de horario.`,
   },
   {
     question: "¿Ofrecen servicio veterinario a domicilio en Tenerife?",

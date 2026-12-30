@@ -4,9 +4,9 @@ const address = {
   street: "Calle Sevilla 24",
   neighborhood: "Finca España",
   city: "La Laguna",
-  postalCode: "38250",
+  postalCode: "38205",
   region: "Tenerife",
-  full: "Calle Sevilla 24, 38250, Finca España, La Laguna",
+  full: "Calle Sevilla 24, 38205, Finca España, La Laguna",
 }
 
 export const contactInfo: ContactInfo = {
@@ -16,20 +16,17 @@ export const contactInfo: ContactInfo = {
   whatsappDisplay: "628 61 14 58",
   address,
   geo: {
-    latitude: 28.47724259536949,
-    longitude: -16.30097361306137,
+    latitude: 28.4771251,
+    longitude: -16.300995,
   },
-  // Sustituir por el enlace de la ficha de Google Business Profile cuando esté verificada
-  mapsUrl: `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(address.full)}`,
+  // Ficha de Google Business Profile de la clínica
+  mapsUrl: "https://www.google.com/maps?cid=14838459842683303287",
   openingHours: [
     {
       days: ["Monday", "Tuesday", "Wednesday", "Thursday"],
       label: "Lunes a Jueves",
       shortLabel: "L-J",
-      slots: [
-        { opens: "09:30", closes: "13:30" },
-        { opens: "17:00", closes: "20:00" },
-      ],
+      slots: [{ opens: "09:30", closes: "19:00" }],
     },
     {
       days: ["Friday"],

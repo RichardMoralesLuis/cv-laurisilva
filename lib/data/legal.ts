@@ -5,16 +5,17 @@ import { contactInfo } from "@/lib/data/contact"
 export const PENDING = "PENDIENTE"
 
 export const legalInfo = {
-  owner: PENDING, // Razón social (p. ej. "Laurisilva Veterinaria S.L.") o nombre del autónomo
-  taxId: PENDING, // CIF / NIF
-  registry: PENDING, // Datos del Registro Mercantil (solo si es sociedad)
+  owner: "Clínica Veterinaria Laurisilva S.L.",
+  taxId: PENDING, // NIF de la sociedad
+  registry: PENDING, // Registro Mercantil: tomo, folio, hoja e inscripción
   professionalBody: "Ilustre Colegio Oficial de Veterinarios de Santa Cruz de Tenerife",
-  collegiateNumber: PENDING, // Nº de colegiado del director técnico
-  degree: PENDING, // Título y Estado de expedición (p. ej. "Grado en Veterinaria, expedido en España")
+  technicalDirector: "Michael Morales Luis",
+  collegiateNumber: "1077",
+  degree: "Grado en Veterinaria por la Universidad de Las Palmas de Gran Canaria (España)",
   address: `${contactInfo.address.street}, ${contactInfo.address.neighborhood}, ${contactInfo.address.postalCode} ${contactInfo.address.city}, Santa Cruz de Tenerife`,
   email: contactInfo.email,
   phone: contactInfo.phone,
-  lastUpdated: "octubre de 2026",
+  lastUpdated: "diciembre de 2026",
 }
 
 export const hasPendingLegalInfo = Object.values(legalInfo).includes(PENDING)

@@ -28,11 +28,10 @@ pnpm lint
 ## Architecture
 
 ### Tech Stack
-- **Framework**: Next.js 16.1.1 (App Router)
+- **Framework**: Next.js 16.5.3 (App Router)
 - **React**: 19.2.3
 - **TypeScript**: 5.x with strict mode
 - **Styling**: Tailwind CSS 4 with custom CSS variables
-- **Animations**: Framer Motion
 - **Icons**: Lucide React
 - **Utilities**: class-variance-authority, clsx, tailwind-merge
 
@@ -41,7 +40,7 @@ pnpm lint
 ```
 app/
 ├── layout.tsx          # Root layout with SEO metadata and Schema.org JSON-LD
-├── page.tsx           # Home page (single-page structure)
+├── page.tsx           # Home page
 └── globals.css        # Global styles, CSS variables, theme configuration
 
 components/
@@ -75,7 +74,7 @@ public/images/        # Static images (logo.jpeg, sala.jpeg, etc.)
 
 3. **Styling System**:
    - Custom CSS variables defined in `app/globals.css` (`:root` and `@theme inline`)
-   - Primary color: `#4A9B8E` (teal from logo)
+   - Primary color: `#2F7A6E` (teal from logo, darkened for AA contrast)
    - Secondary color: `#E17C4A` (orange from parrot)
    - Accent color: `#D8A5A5` (soft pink)
    - Fonts: Poppins for headings (`font-heading`), Inter for body text
@@ -129,7 +128,7 @@ Edit CSS variables in `app/globals.css` (`:root` section):
 ## Important Notes
 
 - **Image Requirements**: Logo and hero images must exist in `public/images/` before running dev server
-- **No Router Required**: Single-page architecture - all sections on home page with anchor navigation
+- **Routes**: home (anchor navigation) plus `/especialidades/[slug]`, `/consejos/[slug]` and `/equipo`; content lives in `lib/data/specialties.ts`, `articles.ts`, `team.ts` and feeds the sitemap
 - **Responsive Design**: Mobile-first approach, test all breakpoints (sm, md, lg)
 - **Package Manager**: This project uses **pnpm**, not npm or yarn
 - **Spanish Language**: All content is in Spanish (es_ES locale)

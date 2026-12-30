@@ -2,6 +2,7 @@ import { Card, CardContent, CardHeader, CardTitle, CardDescription } from "@/com
 import { team } from "@/lib/data/team"
 import { User } from "lucide-react"
 import Image from "next/image"
+import Link from "next/link"
 
 export function TeamSection() {
   return (
@@ -49,6 +50,12 @@ export function TeamSection() {
               </CardContent>
             </Card>
           ))}
+        </div>
+
+        <div className="text-center mt-10">
+          <Link href="/equipo" className="font-semibold text-primary hover:underline">
+            Conoce la formación y experiencia del equipo →
+          </Link>
         </div>
       </div>
     </section>

@@ -1,6 +1,7 @@
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
 import { services } from '@/lib/data/services';
 import Image from 'next/image';
+import Link from 'next/link';
 import {
   Shield,
   Stethoscope,
@@ -92,6 +93,15 @@ export function ServicesSection() {
                   <CardDescription className="text-base leading-relaxed">
                     {service.description}
                   </CardDescription>
+                  {service.href && (
+                    <Link
+                      href={service.href}
+                      aria-label={`Saber más sobre ${service.title}`}
+                      className="mt-4 inline-block font-semibold text-primary hover:underline"
+                    >
+                      Saber más →
+                    </Link>
+                  )}
                 </CardContent>
               </Card>
             );

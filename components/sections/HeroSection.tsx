@@ -10,11 +10,11 @@ export function HeroSection() {
       {/* Background Image with Overlay */}
       <div className="absolute inset-0 z-0">
         <Image
-          src="/images/Portada.jpeg"
-          alt="Veterinario de Laurisilva en la consulta de la clínica veterinaria en La Laguna, Tenerife"
+          src="/images/servicios/criaderos.jpeg"
+          alt="Dragón barbudo sobre una tortuga de tierra, pacientes exóticos de la clínica Laurisilva"
           fill
           sizes="100vw"
-          className="object-cover"
+          className="object-cover object-[50%_30%]"
           priority
         />
         <div className="absolute inset-0 bg-gradient-to-b from-black/60 via-black/50 to-black/70" />

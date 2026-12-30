@@ -21,6 +21,7 @@ export const services: Service[] = [
     description: "Diagnóstico, tratamiento médico y quirúrgico para todo tipo de animales exóticos.",
     icon: "Leaf",
     image: "/images/servicios/exoticos.jpeg",
+    href: "/especialidades/veterinario-exoticos-tenerife",
   },
   {
     id: "peces-anfibios",
@@ -28,6 +29,7 @@ export const services: Service[] = [
     description: "Tratamiento para anfibios y peces ornamentales, tanto de acuario como de estanque.",
     icon: "Fish",
     image: "/images/servicios/anfibios.jpeg",
+    href: "/especialidades/veterinario-peces-anfibios-tenerife",
   },
   {
     id: "grandes-animales",
@@ -35,6 +37,7 @@ export const services: Service[] = [
     description: "Servicios veterinarios especializados para bovinos, caprinos, ovinos, suidos (cerdos) y aves de corral.",
     icon: "Bird",
     image: "/images/servicios/grandes-animales.jpeg",
+    href: "/especialidades/veterinario-ganaderia-tenerife",
   },
   {
     id: "nucleos-zoologicos",
@@ -42,6 +45,7 @@ export const services: Service[] = [
     description: "Asesoramiento, redacción, legalización y creación de núcleos zoológicos. Creación y tramitación de REGAC.",
     icon: "Building",
     image: "/images/servicios/nucleos-zoologicos.jpeg",
+    href: "/especialidades/nucleos-zoologicos-canarias",
   },
   {
     id: "columbofilia",
@@ -49,6 +53,7 @@ export const services: Service[] = [
     description: "Servicio especializado en la salud y rendimiento de palomares.",
     icon: "Wind",
     image: "/images/servicios/columbofilia.jpeg",
+    href: "/especialidades/veterinario-palomas-colombofilia",
   },
   {
     id: "canaricultura",
@@ -56,6 +61,7 @@ export const services: Service[] = [
     description: "Atención para criaderos de canarios y aves paseriformes.",
     icon: "Feather",
     image: "/images/servicios/canaricultura.jpeg",
+    href: "/especialidades/veterinario-canarios-canaricultura",
   },
   {
     id: "medicina-criaderos",
@@ -63,6 +69,7 @@ export const services: Service[] = [
     description: "Medicina especializada y consultoría técnica para centros de cría.",
     icon: "Home",
     image: "/images/servicios/criaderos.jpeg",
+    href: "/especialidades/nucleos-zoologicos-canarias",
   },
   {
     id: "cetreria",
@@ -70,6 +77,7 @@ export const services: Service[] = [
     description: "Gestión sanitaria y medicina para aves de presa.",
     icon: "Zap",
     image: "/images/servicios/cetreria.jpeg",
+    href: "/especialidades/veterinario-rapaces-cetreria",
   },
   {
     id: "fauna-salvaje",
@@ -84,6 +92,7 @@ export const services: Service[] = [
     description: "Consultas de especialidad, medicina preventiva y cirugía general para mascotas convencionales.",
     icon: "PawPrint",
     image: "/images/servicios/perro-gato.jpeg",
+    href: "/especialidades/veterinario-perros-gatos-la-laguna",
   },
   {
     id: "laboratorio",

@@ -4,6 +4,7 @@ export interface Service {
   description: string
   icon: string
   image?: string
+  href?: string
 }
 
 export interface TeamMember {
@@ -13,6 +14,40 @@ export interface TeamMember {
   bio: string
   image?: string
   imagePosition?: string
+  jobTitle: string
+  profile: string[]
+  education: string[]
+  memberships?: string[]
+}
+
+export interface ContentSection {
+  heading: string
+  paragraphs?: string[]
+  items?: string[]
+}
+
+export interface Specialty {
+  slug: string
+  name: string
+  title: string
+  description: string
+  heading: string
+  intro: string
+  image: string
+  imageAlt: string
+  sections: ContentSection[]
+  faqs: FaqItem[]
+  related: string[]
+}
+
+export interface Article {
+  slug: string
+  title: string
+  description: string
+  published: string
+  intro: string
+  sections: ContentSection[]
+  specialty: string
 }
 
 export interface Facility {

@@ -10,9 +10,11 @@ import { cn } from "@/lib/utils"
 const navLinks = [
   { href: "/#inicio", label: "Inicio" },
   { href: "/#servicios", label: "Servicios" },
+  { href: "/especialidades", label: "Especialidades" },
   { href: "/#instalaciones", label: "Instalaciones" },
-  { href: "/#equipo", label: "Equipo" },
+  { href: "/equipo", label: "Equipo" },
   { href: "/#tienda", label: "Tienda" },
+  { href: "/consejos", label: "Consejos" },
   { href: "/#contacto", label: "Contacto" },
 ]
 
@@ -63,14 +65,14 @@ export function Header() {
           </Link>
 
           {/* Desktop Navigation */}
-          <nav suppressHydrationWarning className="hidden lg:flex items-center gap-8">
+          <nav suppressHydrationWarning className="hidden lg:flex items-center gap-5 xl:gap-8">
             {navLinks.map((link) => (
               <Link
                 key={link.href}
                 href={link.href}
                 className={cn(
-                  "text-sm font-medium transition-colors hover:text-primary",
-                  isScrolled ? "text-dark" : "text-white"
+                  "text-sm font-medium transition-colors",
+                  isScrolled ? "text-dark hover:text-primary" : "text-white hover:text-white/80"
                 )}
               >
                 {link.label}

@@ -3,7 +3,7 @@
 :root {
   --background: #ffffff;
   --foreground: #2C3E50;
-  --primary: #4A9B8E;
+  --primary: #2F7A6E;
   --primary-foreground: #ffffff;
   --secondary: #E17C4A;
   --secondary-foreground: #ffffff;
@@ -20,7 +20,7 @@
   --muted-foreground: #64748b;
   --border: #e2e8f0;
   --input: #e2e8f0;
-  --ring: #4A9B8E;
+  --ring: #2F7A6E;
   --radius: 0.5rem;
 }
 

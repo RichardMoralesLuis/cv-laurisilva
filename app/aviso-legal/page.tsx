@@ -25,7 +25,7 @@ export default function AvisoLegalPage() {
         <li>Teléfono: {legalInfo.phone}</li>
         <li>Datos registrales: {legalInfo.registry}</li>
         <li>Colegio profesional: {legalInfo.professionalBody}</li>
-        <li>Número de colegiado del director técnico: {legalInfo.collegiateNumber}</li>
+        <li>Director técnico: {legalInfo.technicalDirector}, colegiado n.º {legalInfo.collegiateNumber}</li>
         <li>Titulación profesional: {legalInfo.degree}</li>
         <li>Normas profesionales aplicables: Código Deontológico para el Ejercicio de la Profesión Veterinaria</li>
       </ul>

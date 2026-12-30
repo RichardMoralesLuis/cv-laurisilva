@@ -1,8 +1,9 @@
 import { contactInfo, toE164 } from "@/lib/data/contact"
 import { facilities } from "@/lib/data/facilities"
+import { legalInfo } from "@/lib/data/legal"
 import { services } from "@/lib/data/services"
 import { absoluteUrl, siteConfig } from "@/lib/site"
-import { FaqItem } from "@/types"
+import { Article, FaqItem, Specialty, TeamMember } from "@/types"
 
 const clinicId = absoluteUrl("/#clinica")
 const websiteId = absoluteUrl("/#website")
@@ -23,6 +24,7 @@ export function clinicJsonLd() {
         "@type": "VeterinaryCare",
         "@id": clinicId,
         name: siteConfig.name,
+        legalName: legalInfo.owner,
         alternateName: ["Laurisilva", "Clínica Veterinaria Laurisilva", "CV Laurisilva"],
         description:
           "Clínica veterinaria en La Laguna (Tenerife) especializada en animales exóticos, ganadería y pequeños animales, con laboratorio propio, radiografía digital y quirófano.",
@@ -77,6 +79,8 @@ export function clinicJsonLd() {
           "Aves",
           "Anfibios",
           "Peces ornamentales",
+          "Conejos y pequeños mamíferos",
+          "Invertebrados",
           "Aves rapaces y cetrería",
           "Colombofilia",
           "Canaricultura",
@@ -111,6 +115,63 @@ export function faqJsonLd(items: FaqItem[]) {
       "@type": "Question",
       name: item.question,
       acceptedAnswer: { "@type": "Answer", text: item.answer },
+    })),
+  }
+}
+
+export function breadcrumbJsonLd(trail: { name: string; path: string }[]) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: trail.map((crumb, index) => ({
+      "@type": "ListItem",
+      position: index + 1,
+      name: crumb.name,
+      item: absoluteUrl(crumb.path),
+    })),
+  }
+}
+
+export function specialtyJsonLd(specialty: Specialty) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    name: specialty.heading,
+    description: specialty.description,
+    url: absoluteUrl(`/especialidades/${specialty.slug}`),
+    image: absoluteUrl(specialty.image),
+    serviceType: specialty.name,
+    provider: { "@id": clinicId },
+    areaServed: { "@type": "AdministrativeArea", name: "Tenerife" },
+  }
+}
+
+export function articleJsonLd(article: Article) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    headline: article.title,
+    description: article.description,
+    datePublished: article.published,
+    image: absoluteUrl("/opengraph-image.jpg"),
+    inLanguage: "es-ES",
+    mainEntityOfPage: absoluteUrl(`/consejos/${article.slug}`),
+    author: { "@id": clinicId },
+    publisher: { "@id": clinicId },
+  }
+}
+
+export function teamJsonLd(members: TeamMember[]) {
+  return {
+    "@context": "https://schema.org",
+    "@graph": members.map((member) => ({
+      "@type": "Person",
+      "@id": absoluteUrl(`/equipo#${member.id}`),
+      name: member.name,
+      jobTitle: member.jobTitle,
+      description: member.bio,
+      image: member.image ? absoluteUrl(member.image) : undefined,
+      worksFor: { "@id": clinicId },
     })),
   }
 }
