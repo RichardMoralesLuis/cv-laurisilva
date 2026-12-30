@@ -1,13 +1,12 @@
 import { contactInfo } from "@/lib/data/contact"
 
-// TODO(producción): completar con los datos reales del titular antes de publicar.
-// Mientras quede algún valor "PENDIENTE", las páginas legales muestran un aviso visible.
+// Si algún valor queda como "PENDIENTE", las páginas legales muestran un aviso visible.
 export const PENDING = "PENDIENTE"
 
 export const legalInfo = {
   owner: "Clínica Veterinaria Laurisilva S.L.",
   taxId: "B24813768",
-  registry: PENDING, // Registro Mercantil: tomo, folio, hoja e inscripción
+  registry: "Registro Mercantil de Tenerife, folio electrónico, hoja TF-75974, inscripción 1.ª, IRUS 1000461758363",
   professionalBody: "Ilustre Colegio Oficial de Veterinarios de Santa Cruz de Tenerife",
   technicalDirector: "Michael Morales Luis",
   collegiateNumber: "1077",
