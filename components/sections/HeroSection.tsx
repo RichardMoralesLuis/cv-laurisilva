@@ -10,11 +10,11 @@ export function HeroSection() {
       {/* Background Image with Overlay */}
       <div className="absolute inset-0 z-0">
         <Image
-          src="/images/servicios/criaderos.jpeg"
-          alt="Dragón barbudo sobre una tortuga de tierra, pacientes exóticos de la clínica Laurisilva"
+          src="/images/portada-camaleon.jpeg"
+          alt="Camaleón verde y naranja sobre una rama"
           fill
           sizes="100vw"
-          className="object-cover object-[50%_30%]"
+          className="object-cover object-[66%_20%]"
           priority
         />
         <div className="absolute inset-0 bg-gradient-to-b from-black/60 via-black/50 to-black/70" />

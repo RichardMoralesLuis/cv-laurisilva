@@ -27,7 +27,7 @@ export const specialties: Specialty[] = [
         heading: "Cómo es una consulta de exóticos",
         paragraphs: [
           "Buena parte de los problemas de estos animales tiene que ver con cómo viven: la temperatura, la luz, la humedad o la dieta. Por eso, además de explorar al animal, dedicamos tiempo a preguntarte por su instalación y su alimentación.",
-          "Si hacen falta pruebas, contamos en la propia clínica con laboratorio, radiografía digital, ecografía y quirófano con anestesia inhalatoria.",
+          "Si hacen falta pruebas, contamos en la propia clínica con laboratorio, radiografía digital, ecografía y quirófano con anestesia inhalatoria. También ofrecemos hospitalización diurna para animales exóticos.",
         ],
       },
       {
@@ -165,8 +165,8 @@ export const specialties: Specialty[] = [
     heading: "Veterinario de conejos, cobayas y hurones en Tenerife",
     intro:
       "Conejos, cobayas, hurones, hámsters, chinchillas y erizos necesitan un manejo, una dieta y una anestesia pensados para ellos.",
-    image: "/images/consulta-animales-exoticos.jpeg",
-    imageAlt: "Consulta de animales exóticos de la clínica Laurisilva en La Laguna",
+    image: "/images/servicios/conejos.jpeg",
+    imageAlt: "Conejo gris y blanco de pelo largo",
     sections: [
       {
         heading: "Qué hacemos en consulta",
@@ -366,7 +366,7 @@ export const specialties: Specialty[] = [
     name: "Ganadería y grandes animales",
     title: "Veterinario de ganado y cabras en Tenerife",
     description:
-      "Veterinario de cabras, ovejas, vacas, cerdos y aves de corral en Tenerife. Servicio para ganaderías y pequeños propietarios, también a domicilio.",
+      "Veterinario de cabras, ovejas, vacas, cerdos, aves de corral y abejas en Tenerife. Para ganaderías y pequeños propietarios, también a domicilio.",
     heading: "Veterinario de ganadería en Tenerife",
     intro:
       "Trabajamos con cabras, ovejas, vacas, cerdos y aves de corral, tanto en ganaderías como con familias que tienen unos pocos animales.",
@@ -381,6 +381,12 @@ export const specialties: Specialty[] = [
           "Cirugía",
           "Consejo sobre nutrición y manejo",
           "Creación y tramitación de REGAC",
+        ],
+      },
+      {
+        heading: "Abejas y apicultura",
+        paragraphs: [
+          "También ofrecemos medicina apícola: asesoramiento técnico y sanitario para colmenas, y prevención y control de enfermedades.",
         ],
       },
       {

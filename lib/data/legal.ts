@@ -6,7 +6,7 @@ export const PENDING = "PENDIENTE"
 
 export const legalInfo = {
   owner: "Clínica Veterinaria Laurisilva S.L.",
-  taxId: PENDING, // NIF de la sociedad
+  taxId: "B24813768",
   registry: PENDING, // Registro Mercantil: tomo, folio, hoja e inscripción
   professionalBody: "Ilustre Colegio Oficial de Veterinarios de Santa Cruz de Tenerife",
   technicalDirector: "Michael Morales Luis",

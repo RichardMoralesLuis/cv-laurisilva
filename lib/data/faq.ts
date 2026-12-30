@@ -38,6 +38,11 @@ export const faqs: FaqItem[] = [
       "Sí. Disponemos de laboratorio propio para análisis clínicos, sala de radiografía digital, ecografía y quirófano equipado con anestesia inhalatoria y monitorización.",
   },
   {
+    question: "¿Tienen hospitalización?",
+    answer:
+      "Sí, ofrecemos hospitalización diurna para perros, gatos y animales exóticos. Si tu animal necesita quedarse ingresado por la noche, lo derivamos a un hospital veterinario.",
+  },
+  {
     question: "¿Dónde está ubicada la clínica veterinaria Laurisilva?",
     answer: `Estamos en ${contactInfo.address.street}, ${contactInfo.address.neighborhood}, ${contactInfo.address.postalCode} ${contactInfo.address.city}, Tenerife. Atendemos clientes de toda Tenerife y las Islas Canarias, especialmente en animales exóticos y ganadería.`,
   },

@@ -28,3 +28,8 @@ Este directorio debe contener las imágenes de la clínica.
   - Sala de espera: mínimo 1920x1080px (16:9)
   - Instalaciones: 1200x800px
   - Equipo: 400x400px (cuadrado, para avatares)
+
+## Fotos de banco (Licencia Unsplash: uso comercial gratuito, sin atribución obligatoria)
+
+- `portada-camaleon.jpeg`: David Clode, https://unsplash.com/photos/82VIo-VQB5c (recortada)
+- `servicios/conejos.jpeg`: Chan Swan, https://unsplash.com/photos/y8y5Ie5lhkc

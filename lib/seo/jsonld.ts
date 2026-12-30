@@ -25,6 +25,7 @@ export function clinicJsonLd() {
         "@id": clinicId,
         name: siteConfig.name,
         legalName: legalInfo.owner,
+        taxID: legalInfo.taxId,
         alternateName: ["Laurisilva", "Clínica Veterinaria Laurisilva", "CV Laurisilva"],
         description:
           "Clínica veterinaria en La Laguna (Tenerife) especializada en animales exóticos, ganadería y pequeños animales, con laboratorio propio, radiografía digital y quirófano.",
@@ -86,6 +87,7 @@ export function clinicJsonLd() {
           "Canaricultura",
           "Fauna silvestre",
           "Ganadería",
+          "Medicina apícola",
           "Núcleos zoológicos",
           "Perros y gatos",
         ],
